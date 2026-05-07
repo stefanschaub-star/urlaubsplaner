@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Urlaubsplaner">
+<meta name="theme-color" content="#1c1c1e">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEd0lEQVR4nO3Z0W7bMBBEUX0I0X/OF7sFggZ2Etm0huRwdy9xHxuIGp2XNMdhPa39IT3vR5x+7PtWzv3xhWPfju5zc+g+9qXoeW4g58c+DfXnxvJ47HPQtdxwoJMi6NCA0ENq6CE16NCA0ENq6CE19JAaekgNPaQGIJJCD6mhh9TQQ2oAIin0kBqASAo9pAYgkkIPqQGIpNBDagAiKQCRFHpIDUAkBSCSQg+pAYikAERSACIpAJEUgEgKQCQFIJICEEmhh6QARFIAIikAkRSASApAJAUgkgIQSQHo1UAfN/sddg5A/4f4uL2b/c47VB3QBTdIehjQfgPPa49wg6RWENAkOmUZFQK0gE5BRlUALdZTx1B+QBY6dRglB2TXk95QZkB2NxUMpQVkF1PEUE5Adit1DCUEZFdSylA2QHYf1QylAmSXUdBQHkB2EzUNAQhA2uz2G4x5DbeGsoYyALI7qGwIQACqDcguoLghAPmzb1gXkP3bYwhAW2RfEkCxsy9ZEZD9q2MIQBtl3xNAsbPvWQuQ/XtjCEDbZV8VQLGzrwqg2NlXBVDs7KsCKHb2VQEUO/uqAIqdfdUqgOxfGkOxAWU1ZF8VQLGzrwqg2NlXBVDs7KsCKHb2VQEUO/uqAIqdfVUAxc6+aiFA+QzZ9wRQ7Ox7Aih29j3LAcpkyL4kgGJnXxJAsbMvWRRQDkP2DQEUO/uGpQFFN2RfTx3ffoMB7+BGAKDw2R3U1NPSAGoBDdkXGzO7/QbD3sQNAkDhs5uopqclA9SCGLKvNHJw+w3Gv5LbRx09LSWgtrEh+zLjp7bfYNaLua1U0NMSA2qbGbKvMWtk+w3mvp7bTW49LT2gtoEh+wJz57XfYNF7QmfSsPYbrHtV9MxY1X6D1S8MnbF72m/geW3ojFrSfgPz++NGHNB+g03CzcXd7DfYPKC82Md+AwqdAdCNM+0AiCMdAHGkAyCOdADEkQ6AONIpAYgyBSCSAhBJAYikAERSUQEt+x0k34PGFhLQml9ll/3OvOxBMwoG6OXWoxbP96BJRQLUubW+eL4HzSsMoLe2VhbP96Cp2f6UIW7d/0nWPOjaCAseNDvn38LGbq2P/u5PXXvQhZ/amZH5j6mThnOZ2+dBy9rir/EzJvv548sepP/LGT8+qS0A9Rwe1POgEoAujL7/g956yrwHrf+Ozl/jZ2+954OmTrf+I5r/H2jB1qUetP4LbvEficu2WPOgBXrOHrT+220BiOIGIJI6/h37JShuACIpAJEUgEgKQCQFIJICEEkBiKQARFLH57HfgyJ2fB37VShiACKp4/7Yb0OxOr4d+4UoVgAiqe+AMET9/aIHQNTf74AwRD2d6gEQ9fQMEIboeS/0AIie9xoQhuisLj0AorN6AWGIfvaGHgzRt97WgyH66qIeANFn1wFhiCQ9GCreAD0YKtswPRgq2GA9GCrVFD0wqtBcOhjK3SI9GErZUj0wypSHDowS5IbzeOxzUH9uLOfHPg09zw2k+9iXovvcHIRj365ysz/uX7ftBUodUwU5AAAAAElFTkSuQmCC">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIlVybGF1YnNwbGFuZXIiLCAic2hvcnRfbmFtZSI6ICJVcmxhdWIiLCAiZGVzY3JpcHRpb24iOiAiUGVyc1x1MDBmNm5saWNoZSBVcmxhdWJzcGxhbnVuZyIsICJzdGFydF91cmwiOiAiLi8iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0LXByaW1hcnkiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjMGQwZDBkIiwgInRoZW1lX2NvbG9yIjogIiMxYzFjMWUiLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFNQUFBQURBQ0FJQUFBRGR2dnRRQUFBRWQwbEVRVlI0bk8zWjBXN2JNQkJFVVgwSTBYL09GN3NGZ2daMkV0bTBodVJ3ZHk5eEh4dUlHcDJYTk1kaFBhMzlJVDN2UjV4KzdQdFd6djN4aFdQZmp1NXpjK2crOXFYb2VXNGc1OGMrRGZYbnh2SjQ3SFBRdGR4d29KTWk2TkNBMEVOcTZDRTE2TkNBMEVOcTZDRTE5SkFhZWtnTlBhUUdJSkpDRDZtaGg5VFFRMm9BSWluMGtCcUFTQW85cEFZZ2trSVBxUUdJcE5CRGFnQWlLUUNSRkhwSURVQWtCU0NTUWcrcEFZaWtBRVJTQUNJcEFKRVVnRWdLUUNRRklKSUNFRW1oaDZRQVJGSUFJaWtBa1JTQVNBcEFKQVVna2dJUVNRSG8xVUFmTi9zZGRnNUEvNGY0dUwyYi9jNDdWQjNRQlRkSWVoalFmZ1BQYTQ5d2c2UldFTkFrT21VWkZRSzBnRTVCUmxVQUxkWlR4MUIrUUJZNmRSZ2xCMlRYazk1UVprQjJOeFVNcFFWa0YxUEVVRTVBZGl0MURDVUVaRmRTeWxBMlFIWWYxUXlsQW1TWFVkQlFIa0IyRXpVTkFRaEEydXoyRzR4NURiZUdzb1l5QUxJN3FHd0lRQUNxRGNndW9MZ2hBUG16YjFnWGtQM2JZd2hBVzJSZkVrQ3hzeTlaRVpEOXEyTUlRQnRsM3hOQXNiUHZXUXVRL1h0akNFRGJaVjhWUUxHenJ3cWcyTmxYQlZEczdLc0NLSGIyVlFFVU8vdXFBSXFkZmRVcWdPeGZHa094QVdVMVpGOFZRTEd6cndxZzJObFhCVkRzN0tzQ0tIYjJWUUVVTy91cUFJcWRmVlVBeGM2K2FpRkErUXpaOXdSUTdPeDdBaWgyOWozTEFjcGt5TDRrZ0dKblh4SkFzYk12V1JSUURrUDJEUUVVTy91R3BRRkZOMlJmVHgzZmZvTUI3K0JHQUtEdzJSM1UxTlBTQUdvQkRka1hHek83L1FiRDNzUU5Ba0RoczV1b3BxY2xBOVNDR0xLdk5ISncrdzNHdjVMYlJ4MDlMU1dndHJFaCt6TGpwN2JmWU5hTHVhMVUwTk1TQTJxYkdiS3ZNV3RrK3czbXZwN2JUVzQ5TFQyZ3RvRWgrd0p6NTdYZllORjdRbWZTc1BZYnJIdFY5TXhZMVg2RDFTOE1uYkY3Mm0vZ2VXM29qRnJTZmdQeisrTkdITkIrZzAzQ3pjWGQ3RGZZUEtDODJNZCtBd3FkQWRDTk0rMEFpQ01kQUhHa0F5Q09kQURFa1E2QU9OSXBBWWd5QlNDU0FoQkpBWWlrQUVSU1VRRXQreDBrMzRQR0ZoTFFtbDlsbC8zT3ZPeEJNd29HNk9YV294YlA5NkJKUlFMVXViVytlTDRIelNzTW9MZTJWaGJQOTZDcDJmNlVJVzdkLzBuV1BPamFDQXNlTkR2bjM4TEdicTJQL3U1UFhYdlFoWi9hbVpINWo2bVRobk9aMitkQnk5cmlyL0V6SnZ2NTQ4c2VwUC9MR1Q4K3FTMEE5UndlMVBPZ0VvQXVqTDcvZzk1Nnlyd0hyZitPemwvaloyKzk1NE9tVHJmK0k1ci9IMmpCMXFVZXRQNExidkVmaWN1MldQT2dCWHJPSHJUKzIyMEJpT0lHSUpJNi9oMzdKU2h1QUNJcEFKRVVnRWdLUUNRRklKSUNFRWtCaUtRQVJGTEg1N0hmZ3lKMmZCMzdWU2hpQUNLcDQvN1liME94T3I0ZCs0VW9WZ0FpcWUrQU1FVDkvYUlIUU5UZjc0QXdSRDJkNmdFUTlmUU1FSWJvZVMvMEFJaWU5eG9RaHVpc0xqMEFvck42QVdHSWZ2YUdIZ3pSdDk3V2d5SDY2cUllQU5GbjF3RmhpQ1E5R0NyZUFEMFlLdHN3UFJncTJHQTlHQ3JWRkQwd3F0QmNPaGpLM1NJOUdFclpVajB3eXBTSERvd1M1SWJ6ZU94elVIOXVMT2ZIUGcwOXp3MmsrOWlYb3Z2Y0hJUmozNjV5c3ovdVg3ZnRCVW9kVXdVNUFBQUFBRWxGVGtTdVFtQ0MiLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9LCB7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFMNmtsRVFWUjRuTzNhVzI1Y3VSVkFVUTFFeUp3ejRpUm9CNGE2Mmk1ZjFZT2JqMFdzYjZzdWVjNys4c2ZId2VmejgxOHdpWG9ibk9Fbm56bjRxZDRHNTRtVFR3OGs2czF6L2pyNUhFQ2kzcndqVC83cU1LMTZPdzg0K1J2RHRPcnQzTzdrTHdwTHF6ZDQ4Wk8vSHl5dDN1QUZULzVtc0tWNnN4YzUrVHZCbHVyTm52amtid05IcVRkK3NwTy9CeHlsM3ZnSlR2NEd3T2V4TWNydkhmZzhLa0Q1WFFOMzFJVjQ4OG52RjdpakxzVGJUbjZ6d0VWMUxkNXc4anNGTHFwcjhkS1QzeWJ3Z0xvY0x6cjVQUUlQcU12eHhNbnZEbmlodWlqZlBQbDlBUzlVRitYeXlXOEtlSk82TGhkT2ZrZkFtOVIxdVh2eTJ3RUdxRXZ6bTVQZkN6QkFYWnAvblB4R2dNSHE2bnc1K1YwQWc5WFYrZXZrdHdDRUJBaklTQThRRXlBZ0kwQkFSb0NBalBRQU1RRUNNdElEeEFRSXlFZ1BFQk1nSUNOQVFFYUFnSXowQURFQkFqSUNCR1FFQ01oSUR4QVRJQ0FqUUVCR2dJQ005QUF4QVFJeUFnUmtCQWpJU0E4UUV5QWdJMEJBUm9DQWpBQUJHUUVDTXRJRHhBUUl5QWdRa0JFZ0lDTkFRRWFBZ0l6MEFERUJBaklDQkdRRUNNZ0lFSkFSSUNBalFFQkdnSUNNQUFFWkFRSXlBZ1JrQkFqSUNCQ1FFU0FnSTBCQVJvQ0FqQUFCR1FFQ010SURaQVFJeUFnUWtCRWdJQ05BUUVhQWdJd0FBUmtCQWpJQ0JHUUVDTWdJRUpBUklDQWpRRUJHZ0lDTUFBRVpBUUl5QXNSVFB2NzluLy9KZndhTEVpQ2VJa0E4UTRENG14OUJlYmY4TTVtRUFQRTNBc1JJQW5TME1ibVJKSDVIZ0k2V2QwZUFEaWRBQjhrckkwbmNFS0NENUUwUklHNEkwT2J5am9nUmR3alE1dkoyQ0JCM0NOQ0c4bDZJRVJjSjBJYnlSZ2dRRnduUVZ2STZ5QkRmSWtCYnlic2dRSHlMQUMwdmIwRXVmd0llSmtETHkvYy9sejhCRHhPZ2hlV2JQNVg4T1hpQUFDMHMzL21wNU0vQkF3Um9TZm0yVHl0L0dyNUZnSmFVNy9tMDhxZmhXd1JvTWZtR0x5Ri9KaTRTb01Ya3U3MkUvSm00U0lDV2tXLzFjdkluNDQ4RWFCbjVQaThuZnpMK1NJQVdrRy95MHZMbjR3NEJXa0MrdzB2TG40ODdCR2hxK2ZadUkzOUtma21BcHBidjdUYnlwK1NYQkdoUytjWnVLWDlXYmdqUXBQSmQzVkwrck53UW9PbmtXN3E5L0luNVNZQ21rKy9uOXZJbjVpY0JtazYrbjl2TG41aWZCR2c2K1g1dUwzOWlmaEtnaWVTYmVaVDh1ZmtVb0tua08zbVUvTG41RktCSjVOdDRyUHpwRHlkQVU4ajM4Rmo1MHg5T2dLYVE3K0d4OHFjL25BQk5JZC9EWStWUGZ6Z0JxaCtnM2tBK1pDaWMvL3dYSEM3ZlBUNEVLSnovL0JjY0x0ODlQZ1FvblAvOEZ4d3UzejArQkNpYy8vd1hIQ3ZmT203a0kzRWdBZXF1dnQ0M2J1UWpjU0FCNnE2KzNqZHU1Q054SUFIcXJyN2VOMjdrSTNFZ0FlcXV2dDQzYnVRamNTQUI2cTYrM2pkdTVDTnhJQUVxTHIzZU5PN0l4K01vQWxSY2VyMWozSkdQeDFFRXFMajBlc2U0SXgrUG93aFFjZW4xam5GSFBoNUhFYURpMHVzZDQ0NThQSTRpUU1XbDF6dkdIZmw0SEVXQXhsNTN2VjFjbEkvS0lRUm83SFhYZThWRithZ2NRb0RHWG5lOVYxeVVqOG9oQkdqc2RkZDd4VVg1cUJ4Q2dNWmVkNzFYWEpTUHlpRUVhT3gxMTN2RlJmbW9IRUtBeGw1M3ZWZGNsSS9LSVFSbzdIWFhlOFZGK2FnY1FvREdYbmU5VjF5VWo4b2hCR2pzZGRkN3hVWDVxQnhDZ01aZWQ3MVhYSlNQeWlFRWFPeDExM3ZGUmZtb0hFS0F4bDUzdlZkY2xJL0tJUVJvN0hYWGU4VkYrYWdjUW9ER1huZTlWMXlVajhvaEJHanNkZGQ3eFVYNXFCeENnRVpkZEwxUlBDQWZtKzBKMEtpTHJuZUpCK1Jqc3owQkdudmQ5VVp4VVQ0cWh4Q2dzZGRkN3hVWDVhTnlDQUVhZTkzMVhuRlJQaXFIRUtDeDExM3ZGUmZsbzNJSUFScDczZlZlY1ZFK0tvY1FvTEhYWGU4VkYrV2pjZ2dCR252ZDlWNXhVVDRxaHhDZ3NkZGQ3eFVYNWFOeUNBRWFlOTMxWG5GUlBpcUhFS0N4MTEzdkZSZmxvM0lJQVJwNzNmVmVjVkUrS29jUW9MSFhYZThWRitXamNnZ0JHbnZkOVY1eFVUNHFoeENnc2RkZDd4VVg1YU55Q0FFYWU5MzFYbkZSUGlxSEVLQ3gxMTN2RlJmbG8zSUlBU291dmQ0dTdzakg0eWdDVkZ4NnZXUGNrWS9IVVFTb3VQUjZ4N2dqSDQrakNGQng2ZldPY1VjK0hrY1JvT0xTNngzampudzhqaUpBeGFYWE84WWQrWGdjUllDNnE2ODNqUnY1U0J4SWdMcXJyL2VORy9sSUhFaUF1cXV2OTQwYitVZ2NTSUM2cTYvM2pSdjVTQnhJZ0xxcnIvZU5HL2xJSEVpQXVxdXY5NDBiK1VnY1NJRHFCNmkzamcvcENlYy8vd1dIeTNlUER3RUs1ei8vQllmTGQ0OFBBUXJuUC84Rmg4dDNqdzhCQ3VjLy93Vjh5cEQwbkVxQXBwRHY0Ykh5cHorY0FFMGgzOE5qNVU5L09BR2FRcjZIeDhxZi9uQUNOSkY4RzQrU1B6ZWZBalNWZkNlUGtqODNud0kwb1h3enQ1Yy9NVDhKMEhUeS9keGUvc1Q4SkVEVHlmZHplL2tUODVNQVRTZmZ6KzNsVDh4UEFqU3BmRXUzbEQ4ck53Um9Vdm11YmlsL1ZtNEkwTlR5amQxRy9wVDhrZ0JOTGQvYmJlUlB5UzhKMEFMeTdWMWEvbnpjSVVBTHlIZDRhZm56Y1ljQUxTUGY1T1hrVDhZZkNkQXk4bjFlVHY1ay9KRUFMU2JmNmlYa3o4UkZBclNZZkxlWGtEOFRGd25Ra3ZJTm4xYitOSHlMQUMwcDMvTnA1VS9EdHdqUXd2SnRuMHIrSER4QWdCYVc3L3hVOHVmZ0FRSzB2SHp6Yy9rVDhEQUJXbDYrLzduOENYaVlBRzBsYjRIbzhDMEN0Slc4Q3dMRXR3alFodkk2U0E4WENkQ0c4a1lJRUJjSjBPYnlYb2dPZHdqUTV2SjJDQkIzQ05CQjhvNklEamNFNkNCNVV3U0lHd0owdEx3eWNuTTRBVHBhM2gwQk9wd0E4VGR5dzBnQ3hOOElFQ01KRUU4UkZKNGhRRHhGZ0hpR0FBRVpBUUl5UndUb1A0Nno0TWtYWndBQmNweEpUNzQ0QXdpUTQweDY4c1VaUUlBY1o5S1RMODRBQXVRNGs1NThjUVlRSU1lWjlPU0xNNEFBT2M2a0oxK2NBUVRJY1NZOStlSU1JRUNPTStuSkYyY0FBWEtjU1UrK09BTUlrT05NZXZMRkdVQ0FIR2ZTa3kvT0FFY0VDSmlUQUFFWkFRSXlBZ1JrQkFqSUNCQ1FFU0FnSTBCQVJvQ0FqQUFCR1FFYWFyLy9odStMZUlZQURiWGZjUHNpbmlGQWcxd2Y2L2tIL1psdjhVVjhKVUNEN0RUYys2M3JmbCswQ2dGNm8rZkhlcllSOTBYemY5RmFCT2lOOWh0dVh6VC9GNjFGZ043aXRXTTl3NGo3b3ZtL2FFVUM5QmI3RGJjdm12K0xWaVJBTC9hK3NhNUczQmZOLzBYckVxQVgyMis0ZmRIOFg3U3VJd0kwWml4ZU81UXpEUHI0THhvNUNYdDgwZW9FNkMxL1pjeHc3L2RGSXlkaGp5OWEzWEVCZXNkWXZIc1F4dy82dS8vV3lDOGE4N2RHZnRGT0JPZ3QvLzVyLytMNDRYNzMzeHI1UldQKzFzZ3Yyc21oQVhwK0lNWVAzTHYvb2krYS80djJJMEF2L2pmWEhXNWZOUDhYN2Vmb0FEMDJGdTJRWGZuciszM1JEUC9tS245OUxRTDA3WUdZZjdqMys2SVovczFWL3ZwYUJPakZ4eGY1b2xkOTBaamYyUktnRng5ZjVJdGU5VVZqZm1mcmlBQjk5ZnhZekRZdU8zM1IrNzVseFMrcUptb2tBWHJaOFVVemY4dUtYMVJOMUVqSEJlaUhWdzMwUElQaWkyYitsc2UrS1AvQkF3alFKaVB1aTJiK2xzZStLUC9CQXh3YW9CLzJHR3RmdE9zWDVUOTFBQUU2ZExoOTBmeGZsUC9VQVk0TzBGZjdqY1ZPWDNUOVczYjZvdnhIRGlCQS83ZlRjTy8zUmRlL1phY3Z5bi9rQUFJRVpBUUl5QWdRa0JFZ0lQUHg0K1MvQXppUUFBRVpBUUl5QWdSa0JBaklDQkNRRVNBZ0kwQkFSb0NBakFBQkdRRUNNZ0lFWkFRSXlBZ1FrQkVnSUNOQVFFYUFnSXdBQVptUHJ5Zi9OY0FoUHY1NTh0OEVIRUtBZ0l3QUFSa0JBaklDQkdSK0VTQVpBdDd0dCtrUklPRGRCQWpJQ0JDUUVTQWdJMEJBNWc4QmtpSGdIUzZsUjRDQWR4QWdJQ05BUU9ZYkFaSWg0RlcrblI0QkFsNUZnSUNNQUFHWkJ3TWtROEF6bmtxUEFBSFBFQ0FnSTBCQTVnVUJraUhndTE2V0hnRUN2a3VBZ0l3QUFaa1hCMGlHZ0N2ZWtoNEJBcTU0WTRCa0NQaWR0NmRIZ0lEZkdSUWdHUUsrR3BvZUFRSytFaUFnSTBCQUpnaVFEQUZaZWdRSWlBUDA0K1MzQUF4V1YrZkx5ZThDR0t5dXpqOU9maVBBQUhWcGZuUHlld0VHcUV0ejkrUzNBN3hKWFpjTEo3OGo0RTNxdWx3KytVMEJMMVFYNVpzbnZ5L2doZXFpUEhIeXV3TWVVSmZqUlNlL1IrQUJkVGxlZXZMYkJDNnFhL0dHazk4cGNGRmRpN2VkL0dhQk8rcEN2UG5rOXd2Y1VSZGk0TW52R3ZnOEtqcGZUMzd2d09leEFmcDY4amVBbzlRYlA5bkozd09PVW0vOHhDZC9HOWhTdmRtTG5QeWRZRXYxWmk5NDhqZURwZFVidlBqSjN3K1dWbS93ZGlkL1VaaFd2WjBIblB5TllWcjFkaDU1OGxlSFJMMTV6bDhubndOSTFKdjM3UGt2KzRvVkpjNGtrRXdBQUFBQVNVVk9SSzVDWUlJPSIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIn1dfQ==">
+<title>Urlaubsplaner</title>
+<style>
+/* ─────────────────────────────────────────────────────────────
+   macOS 26 (Tahoe) Dark Mode — official design tokens
+   ───────────────────────────────────────────────────────────── */
+:root {
+  /* Backgrounds — Dark Vibrant */
+  --bg-primary:     #1c1c1e;
+  --bg-secondary:   #141414;
+  --bg-tertiary:    #0d0d0d;
+  --bg-elevated:    #242424;
+
+  /* Fills — dark translucent */
+  --fill-1:         #FFFFFF1A;
+  --fill-2:         #FFFFFF14;
+  --fill-3:         #FFFFFF0D;
+  --fill-4:         #FFFFFF08;
+  --fill-hover:     #FFFFFF24;
+
+  /* Text — dark selected (white-based) */
+  --label-1:        rgba(255,255,255,0.85);   /* #FFFFFFD9 */
+  --label-2:        rgba(255,255,255,0.55);   /* #FFFFFF8C */
+  --label-3:        rgba(255,255,255,0.25);   /* #FFFFFF40 */
+  --label-4:        rgba(255,255,255,0.10);   /* #FFFFFF1A */
+
+  /* Separator */
+  --separator:      rgba(60,60,67,0.29);      /* #3C3C434A */
+  --separator-h:    rgba(255,255,255,0.15);
+
+  /* System Colors — Dark */
+  --sys-blue:       #0091FF;
+  --sys-blue-25:    rgba(0,145,255,0.25);
+  --sys-blue-15:    rgba(0,145,255,0.15);
+  --sys-blue-10:    rgba(0,145,255,0.10);
+  --sys-green:      #30D158;
+  --sys-green-15:   rgba(48,209,88,0.15);
+  --sys-red:        #FF4245;
+  --sys-red-15:     rgba(255,66,69,0.15);
+  --sys-orange:     #FF9230;
+  --sys-orange-15:  rgba(255,146,48,0.15);
+  --sys-purple:     #DB34F2;
+  --sys-purple-15:  rgba(219,52,242,0.15);
+  --sys-teal:       #00D2E0;
+  --sys-teal-15:    rgba(0,210,224,0.15);
+
+  /* Accent = Blue */
+  --accent:         #0091FF;
+  --accent-25:      rgba(0,145,255,0.25);
+  --accent-15:      rgba(0,145,255,0.15);
+  --accent-10:      rgba(0,145,255,0.10);
+  --destructive:    #FF4245;
+  --destructive-25: rgba(255,66,69,0.25);
+
+  /* Typography — SF Pro */
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue', sans-serif;
+
+  /* Radii — macOS uses large rounded panels */
+  --r-sm:  6px;
+  --r-md:  10px;
+  --r-lg:  14px;
+  --r-xl:  18px;
+  --r-2xl: 22px;
+
+  /* Spacing */
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px;
+  --sp-5:20px; --sp-6:24px; --sp-7:32px; --sp-8:48px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.23;
+  color: var(--label-1);
+  background: var(--bg-tertiary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Titlebar ── */
+.titlebar {
+  position: sticky; top: 0; z-index: 100;
+  height: calc(52px + env(safe-area-inset-top));
+  padding-top: env(safe-area-inset-top);
+  display: flex; align-items: center;
+  padding: 0 var(--sp-5);
+  gap: var(--sp-3);
+  background: rgba(28,28,30,0.85);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 0.5px solid var(--separator);
+}
+.titlebar-dots {
+  display: flex; gap: 6px; flex-shrink: 0;
+}
+.titlebar-dot {
+  width: 12px; height: 12px; border-radius: 50%;
+}
+.titlebar-dot.close  { background: #FF5F57; }
+.titlebar-dot.min    { background: #FFBD2E; }
+.titlebar-dot.max    { background: #28C840; }
+.titlebar-title {
+  font-size: 13px; font-weight: 600;
+  color: var(--label-1); margin: 0 auto;
+  letter-spacing: -0.08px;
+}
+.titlebar-date {
+  font-size: 11px; color: var(--label-3);
+  font-weight: 400;
+}
+
+/* ── Layout ── */
+.container {
+  max-width: 960px; margin: 0 auto;
+  padding: var(--sp-6) max(var(--sp-5), env(safe-area-inset-right)) max(var(--sp-8), env(safe-area-inset-bottom));
+  padding-left: max(var(--sp-5), env(safe-area-inset-left));
+}
+
+/* ── Page title — LargeTitle 26px ── */
+.page-title { margin-bottom: var(--sp-6); }
+.page-title h1 {
+  font-size: 26px; font-weight: 400;
+  letter-spacing: 0; color: var(--label-1);
+  line-height: 1.23;
+}
+.page-title p {
+  font-size: 13px; color: var(--label-2);
+  margin-top: 4px; line-height: 1.38;
+}
+
+/* ── Sidebar-style panels ── */
+.panel {
+  background: var(--bg-elevated);
+  border-radius: var(--r-xl);
+  border: 0.5px solid var(--separator);
+  margin-bottom: var(--sp-3);
+  overflow: hidden;
+}
+.panel-header {
+  padding: var(--sp-3) var(--sp-4);
+  display: flex; align-items: center; gap: var(--sp-2);
+  border-bottom: 0.5px solid var(--separator);
+}
+.panel-header h2 {
+  font-size: 13px; font-weight: 600;
+  color: var(--label-1); flex: 1;
+  letter-spacing: -0.08px;
+}
+.panel-body { padding: var(--sp-4); }
+
+/* ── Dashboard tiles ── */
+.tiles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-2);
+}
+.tile {
+  background: var(--fill-1);
+  border-radius: var(--r-lg);
+  padding: var(--sp-3) var(--sp-3) var(--sp-2);
+  border: 0.5px solid var(--separator);
+  transition: background 0.12s;
+  cursor: default;
+  min-height: 80px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.tile:hover { background: var(--fill-hover); }
+
+/* Color accents via top border */
+.tile-blue   { border-top: 2px solid var(--sys-blue);   }
+.tile-green  { border-top: 2px solid var(--sys-green);  }
+.tile-red    { border-top: 2px solid var(--sys-red);    }
+.tile-orange { border-top: 2px solid var(--sys-orange); }
+.tile-purple { border-top: 2px solid var(--sys-purple); }
+.tile-teal   { border-top: 2px solid var(--sys-teal);   }
+
+.tile-label {
+  font-size: 11px; font-weight: 400;
+  color: var(--label-2); line-height: 1.27;
+  margin-bottom: var(--sp-1);
+}
+.tile-value {
+  font-size: 28px; font-weight: 300;
+  line-height: 1; letter-spacing: -0.5px;
+  font-variant-numeric: tabular-nums;
+}
+.tile-blue   .tile-value { color: var(--sys-blue); }
+.tile-green  .tile-value { color: var(--sys-green); }
+.tile-red    .tile-value { color: var(--sys-red); }
+.tile-orange .tile-value { color: var(--sys-orange); }
+.tile-purple .tile-value { color: var(--sys-purple); }
+.tile-teal   .tile-value { color: var(--sys-teal); }
+
+.tile-unit {
+  font-size: 11px; color: var(--label-3);
+  margin-top: 3px; display: flex; align-items: center; gap: 5px;
+  flex-wrap: wrap;
+}
+
+/* Featured Gesamt-Tile */
+.tile-featured {
+  grid-column: 1 / -1;
+  background: rgba(0,145,255,0.08);
+  border: 0.5px solid rgba(0,145,255,0.25);
+  border-top: 2px solid var(--sys-blue);
+  padding: var(--sp-4);
+  min-height: auto;
+}
+.tile-featured:hover { background: rgba(0,145,255,0.12); }
+.tile-featured .tile-value {
+  font-size: 40px; letter-spacing: -1px;
+  color: var(--sys-blue);
+}
+.tile-featured .tile-label { color: rgba(0,145,255,0.65); font-size: 12px; }
+.tile-formula {
+  font-size: 11px; color: rgba(0,145,255,0.55);
+  text-align: right; line-height: 1.7;
+}
+.tile-formula strong { color: rgba(0,145,255,0.8); font-weight: 600; }
+.tile-featured-inner {
+  display: flex; align-items: flex-start;
+  justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap;
+}
+
+/* Extra days input inside tile */
+input.extra-inline {
+  width: 46px; height: 20px; padding: 0 5px;
+  background: var(--fill-2);
+  border: 0.5px solid var(--separator-h);
+  border-radius: var(--r-sm);
+  color: var(--sys-teal);
+  font-size: 11px; font-family: var(--font);
+  text-align: center; outline: none;
+  transition: border-color 0.12s, box-shadow 0.12s;
+  vertical-align: middle;
+  color-scheme: dark;
+}
+input.extra-inline:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3.5px var(--accent-25), 0 0 0 1px var(--accent-15);
+}
+
+/* ── Dashboard hint ── */
+.dashboard-hint {
+  font-size: 13px; color: var(--label-2);
+  padding: var(--sp-2) 0;
+}
+
+/* ── Notifications ── */
+.notification {
+  display: none;
+  border-radius: var(--r-md);
+  padding: var(--sp-3) var(--sp-3);
+  margin-top: var(--sp-3);
+  font-size: 12px; line-height: 1.42;
+}
+.notification.visible { display: block; }
+.notification-title { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+.notification-success {
+  background: var(--sys-green-15);
+  border: 0.5px solid rgba(48,209,88,0.3);
+  color: #30D158;
+}
+.notification-warning {
+  background: var(--sys-orange-15);
+  border: 0.5px solid rgba(255,146,48,0.3);
+  color: #FF9230;
+}
+.notification-error {
+  background: var(--sys-red-15);
+  border: 0.5px solid rgba(255,66,69,0.3);
+  color: #FF4245;
+}
+.notification details summary {
+  cursor: pointer; margin-top: var(--sp-2);
+  font-weight: 600; font-size: 11px; opacity: 0.7;
+}
+.notification pre {
+  font-family: 'SF Mono', Menlo, monospace; font-size: 10px;
+  margin-top: var(--sp-2); background: var(--fill-2);
+  padding: var(--sp-2); white-space: pre-wrap; word-break: break-all;
+  max-height: 160px; overflow-y: auto; border-radius: var(--r-sm);
+  color: var(--label-2);
+}
+.notification code {
+  font-family: 'SF Mono', Menlo, monospace; font-size: 11px;
+  background: var(--fill-2); padding: 1px 5px; border-radius: 4px;
+}
+
+/* ── Drop zone ── */
+.drop-zone {
+  border: 1px dashed rgba(0,145,255,0.3);
+  border-radius: var(--r-lg);
+  padding: 36px var(--sp-5);
+  text-align: center; cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  color: var(--label-2);
+  background: var(--accent-10);
+  user-select: none;
+}
+.drop-zone:hover, .drop-zone.dragover {
+  background: var(--accent-15);
+  border-color: var(--accent);
+  color: var(--sys-blue);
+}
+.drop-zone:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3.5px var(--accent-25), 0 0 0 1px var(--accent-15);
+}
+.drop-icon { font-size: 1.8rem; margin-bottom: var(--sp-3); opacity: 0.5; }
+.drop-label { font-size: 13px; font-weight: 400; line-height: 1.38; }
+.drop-label strong { color: var(--sys-blue); font-weight: 500; }
+.drop-sublabel { font-size: 11px; margin-top: var(--sp-2); color: var(--label-3); }
+
+/* ── Form fields ── */
+.form-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3);
+}
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-group label {
+  font-size: 12px; font-weight: 400;
+  color: var(--label-2); letter-spacing: 0;
+}
+.form-group input {
+  height: 22px; padding: 0 var(--sp-2);
+  border: 0.5px solid var(--separator-h);
+  border-radius: var(--r-sm);
+  background: var(--fill-1);
+  font-size: 13px; font-family: var(--font);
+  color: var(--label-1); outline: none;
+  transition: border-color 0.12s, box-shadow 0.12s;
+  width: 100%;
+  color-scheme: dark;
+}
+.form-group input::placeholder { color: var(--label-3); }
+.form-group input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3.5px var(--accent-25), 0 0 0 1px var(--accent-15);
+  background: var(--fill-2);
+}
+.form-group .hint {
+  font-size: 11px; color: var(--label-3); min-height: 14px; line-height: 1.27;
+}
+.form-group.full-width { grid-column: 1 / -1; }
+.form-error {
+  font-size: 12px; color: var(--sys-red);
+  margin-top: var(--sp-1); display: none;
+}
+.form-error.visible { display: block; }
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: var(--sp-1); height: 22px; padding: 0 12px;
+  border: none; border-radius: var(--r-sm); cursor: pointer;
+  font-size: 13px; font-family: var(--font); font-weight: 400;
+  letter-spacing: -0.08px;
+  transition: background 0.12s, opacity 0.12s;
+  white-space: nowrap;
+}
+.btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3.5px var(--accent-25), 0 0 0 1px var(--accent-15);
+}
+.btn:active { opacity: 0.75; }
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff; font-weight: 500;
+}
+.btn-primary:hover { background: #0a9fff; }
+
+.btn-secondary {
+  background: var(--fill-2);
+  color: var(--label-1);
+  border: 0.5px solid var(--separator-h);
+}
+.btn-secondary:hover { background: var(--fill-hover); }
+.btn-secondary.active {
+  background: var(--accent); color: #fff; border-color: transparent;
+}
+
+.btn-danger {
+  background: var(--destructive-25);
+  color: var(--sys-red);
+  border: 0.5px solid rgba(255,66,69,0.35);
+  height: 22px; padding: 0 10px; font-size: 12px;
+  border-radius: var(--r-sm);
+}
+.btn-danger:hover { background: rgba(255,66,69,0.35); }
+
+/* ── Segmented control ── */
+.view-toggle {
+  display: inline-flex; gap: 0;
+  background: var(--fill-2);
+  padding: 2px; border-radius: var(--r-md);
+  border: 0.5px solid var(--separator);
+  margin-bottom: var(--sp-4);
+}
+.view-toggle .btn {
+  border-radius: 7px; border: none;
+  height: 20px; font-size: 12px; padding: 0 10px;
+  background: transparent; color: var(--label-2); box-shadow: none;
+}
+.view-toggle .btn:hover { color: var(--label-1); }
+.view-toggle .btn.active {
+  background: var(--fill-hover); color: var(--label-1);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+}
+
+/* ── Tags ── */
+.tag {
+  display: inline-flex; align-items: center;
+  height: 16px; padding: 0 6px;
+  font-size: 10px; font-weight: 500;
+  border-radius: 4px; white-space: nowrap;
+}
+.tag-blue   { background: var(--sys-blue-10);  color: var(--sys-blue); }
+.tag-teal   { background: var(--sys-teal-15);  color: var(--sys-teal); }
+.tag-gray   { background: var(--fill-2);       color: var(--label-2); }
+.tag-green  { background: var(--sys-green-15); color: var(--sys-green); }
+
+/* ── Vacation list ── */
+.vacation-list { display: flex; flex-direction: column; gap: 1px; }
+.vacation-card {
+  background: transparent;
+  border-radius: var(--r-md);
+  padding: 8px var(--sp-3);
+  display: flex; justify-content: space-between; align-items: center;
+  gap: var(--sp-3); border: 0.5px solid transparent;
+  transition: background 0.1s, border-color 0.1s;
+}
+.vacation-card:hover {
+  background: var(--fill-1);
+  border-color: var(--separator);
+}
+.vacation-card-period {
+  font-size: 13px; font-weight: 400; color: var(--label-1);
+  margin-bottom: 2px; display: flex; align-items: center;
+  gap: var(--sp-2);
+}
+.vacation-card-desc { font-size: 12px; color: var(--label-1); margin-top: 1px; }
+
+/* ── Holiday list ── */
+.holiday-section {
+  margin-top: var(--sp-5); padding-top: var(--sp-4);
+  border-top: 0.5px solid var(--separator);
+}
+.holiday-section-header {
+  font-size: 11px; font-weight: 600; color: var(--label-2);
+  letter-spacing: 0; text-transform: none; margin-bottom: var(--sp-2);
+}
+.holiday-year {
+  font-size: 11px; font-weight: 600; color: var(--label-3);
+  padding: var(--sp-2) var(--sp-3); margin-top: var(--sp-2);
+}
+.holiday-year:first-of-type { margin-top: 0; }
+.holiday-list { display: flex; flex-direction: column; }
+.holiday-row {
+  display: grid; grid-template-columns: 80px 22px 1fr;
+  align-items: center; gap: var(--sp-2);
+  padding: 5px var(--sp-3);
+  border-radius: var(--r-sm); font-size: 12px;
+  transition: background 0.1s; color: var(--label-2);
+}
+.holiday-row:hover { background: var(--fill-1); }
+.holiday-date { font-variant-numeric: tabular-nums; color: var(--label-1); }
+.holiday-dow  { color: var(--label-2); font-size: 11px; }
+.holiday-name { color: var(--label-1); }
+.holiday-row.is-today .holiday-name { font-weight: 600; color: var(--sys-blue); }
+.holiday-row.is-past  { opacity: 0.4; }
+
+/* ── Empty state ── */
+.empty-state {
+  padding: var(--sp-7) var(--sp-5); text-align: center;
+  color: var(--label-3); font-size: 13px;
+}
+.empty-state-icon { font-size: 2rem; display: block; margin-bottom: var(--sp-3); opacity: 0.3; }
+
+/* ── Calendar ── */
+.calendar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-3); }
+.month-cal {
+  border-radius: var(--r-md); overflow: hidden;
+  border: 0.5px solid var(--separator);
+  background: var(--fill-1);
+}
+.month-cal-header {
+  background: var(--sys-blue-10);
+  color: var(--sys-blue);
+  padding: 6px var(--sp-3);
+  font-size: 11px; font-weight: 600;
+  border-bottom: 0.5px solid var(--separator);
+}
+.month-cal-grid {
+  display: grid; grid-template-columns: repeat(7, 1fr);
+}
+.dcell-hdr {
+  font-size: 9px; font-weight: 600; text-align: center;
+  padding: 4px 0; color: var(--label-3);
+  background: var(--fill-2);
+  border-bottom: 0.5px solid var(--separator);
+}
+.dcell {
+  position: relative; font-size: 10px; text-align: center;
+  padding: 3px 2px; min-height: 22px; line-height: 16px;
+  color: var(--label-2); font-variant-numeric: tabular-nums;
+}
+.dcell.empty   { background: transparent; }
+.dcell.weekend { color: var(--label-3); }
+.dcell.holiday { color: var(--sys-orange); }
+.dcell.employer-free { color: var(--sys-green); }
+.dcell.vacation { background: var(--sys-teal-15); color: var(--sys-teal); font-weight: 600; }
+.dcell.vacation.holiday::after {
+  content: ''; position: absolute; top: 2px; right: 2px;
+  width: 3px; height: 3px; border-radius: 50%;
+  background: var(--sys-orange);
+}
+.today-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--sys-blue); color: #fff;
+  font-size: 9px; font-weight: 700;
+}
+
+/* ── Accordion ── */
+.accordion-btn {
+  width: 100%; background: none; border: none;
+  border-bottom: 0.5px solid var(--separator);
+  padding: var(--sp-3) var(--sp-4);
+  display: flex; align-items: center; justify-content: space-between;
+  cursor: pointer; font-family: var(--font); text-align: left;
+  transition: background 0.1s; color: var(--label-1);
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+}
+.accordion-btn:hover { background: var(--fill-1); }
+.accordion-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3.5px var(--accent-25), 0 0 0 1px var(--accent-15);
+}
+.accordion-btn[aria-expanded="false"] { border-bottom: none; border-radius: var(--r-xl); }
+.accordion-btn-left { display: flex; align-items: center; gap: var(--sp-2); }
+.accordion-btn h2 { font-size: 13px; font-weight: 600; color: var(--label-1); letter-spacing: -0.08px; }
+.accordion-chevron { flex-shrink: 0; color: var(--label-3); transition: transform 0.2s ease; }
+.accordion-btn[aria-expanded="false"] .accordion-chevron { transform: rotate(-90deg); }
+.accordion-body { overflow: hidden; max-height: 900px; transition: max-height 0.3s ease; }
+.accordion-body.collapsed { max-height: 0; }
+
+/* ── Section icon dot ── */
+.section-dot {
+  width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+}
+.dot-blue   { background: var(--sys-blue); }
+.dot-green  { background: var(--sys-green); }
+.dot-purple { background: var(--sys-purple); }
+.dot-orange { background: var(--sys-orange); }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .tiles-grid    { grid-template-columns: repeat(2, 1fr); }
+  .calendar-grid { grid-template-columns: repeat(2, 1fr); }
+  .titlebar-date { display: none; }
+}
+@media (max-width: 620px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .form-group.full-width { grid-column: 1; }
+}
+@media (max-width: 480px) {
+  .tiles-grid { grid-template-columns: 1fr; }
+  .calendar-grid { grid-template-columns: 1fr; }
+  .container { padding: var(--sp-4) var(--sp-3) var(--sp-7); }
+  .page-title h1 { font-size: 22px; }
+}
+</style>
+</head>
+<body>
+
+<!-- macOS-style titlebar -->
+<header class="titlebar">
+  <div class="titlebar-dots">
+    <div class="titlebar-dot close"></div>
+    <div class="titlebar-dot min"></div>
+    <div class="titlebar-dot max"></div>
+  </div>
+  <span class="titlebar-title">Urlaubsplaner</span>
+  <span class="titlebar-date" id="headerDate"></span>
+</header>
+
+<div class="container">
+
+  <div class="page-title">
+    <h1>Urlaubsplanung</h1>
+    <p id="importDateDisplay">Noch kein Report importiert.</p>
+  </div>
+
+  <!-- SECTION 1: IMPORT -->
+  <div class="panel">
+    <button class="accordion-btn" id="importToggle" aria-expanded="true" aria-controls="importBody">
+      <div class="accordion-btn-left">
+        <span class="section-dot dot-blue"></span>
+        <h2>Report importieren</h2>
+        <span class="tag tag-gray" id="importTag" style="display:none"></span>
+      </div>
+      <svg class="accordion-chevron" width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 10.5 3.5 6h9L8 10.5z"/>
+      </svg>
+    </button>
+    <div class="accordion-body" id="importBody">
+      <div class="panel-body">
+        <div class="drop-zone" id="dropZone" role="button" tabindex="0" aria-label="HTML-Report importieren">
+          <div class="drop-icon">📄</div>
+          <p class="drop-label">Datei hierher ziehen oder <strong>zum Öffnen klicken</strong></p>
+          <p class="drop-sublabel">Akzeptiert: .html, .htm — Personal Vacation/Expense Detail Report</p>
+          <input type="file" id="fileInput" accept=".html,.htm" style="display:none" aria-hidden="true">
+        </div>
+        <div class="notification notification-success" id="alertSuccess" role="status"></div>
+        <div class="notification notification-warning" id="alertWarning" role="status"></div>
+        <div class="notification notification-error"   id="alertError"   role="alert"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: DASHBOARD -->
+  <div class="panel">
+    <div class="panel-header">
+      <span class="section-dot dot-green"></span>
+      <h2>Urlaubsübersicht</h2>
+    </div>
+    <div class="panel-body">
+      <div class="dashboard-hint" id="dashboardHint" style="display:none">
+        Bitte zuerst einen Report importieren, um die Berechnung zu starten.
+      </div>
+      <div class="tiles-grid" id="tilesGrid">
+
+        <div class="tile tile-blue">
+          <div>
+            <div class="tile-label">Resturlaub Vorjahr</div>
+            <div class="tile-value" id="tileBalance">--</div>
+          </div>
+          <div class="tile-unit">Tage</div>
+        </div>
+
+        <div class="tile tile-blue">
+          <div>
+            <div class="tile-label">Jahresanspruch</div>
+            <div class="tile-value" id="tileEntitlement">--</div>
+          </div>
+          <div class="tile-unit">Tage</div>
+        </div>
+
+        <div class="tile tile-teal">
+          <div>
+            <div class="tile-label">Zusätzliche Tage</div>
+            <div class="tile-value" id="tileExtraDaysVal">--</div>
+          </div>
+          <div class="tile-unit">
+            Tage
+            <input type="number" id="inputExtraDays" class="extra-inline" min="0" step="0.5" value="0"
+              aria-label="Zusätzliche Urlaubstage"
+              title="Tage, die nicht im Report stehen (z.B. unbezahlte Urlaubstage)">
+          </div>
+        </div>
+
+        <div class="tile tile-featured">
+          <div class="tile-featured-inner">
+            <div>
+              <div class="tile-label">Gesamt verfügbar (a + b + c)</div>
+              <div class="tile-value" id="tileTotal">--</div>
+              <div class="tile-unit">Tage</div>
+            </div>
+            <div class="tile-formula" id="tileTotalFormula"></div>
+          </div>
+        </div>
+
+        <div class="tile tile-orange">
+          <div>
+            <div class="tile-label">Bereits genommen</div>
+            <div class="tile-value" id="tileTaken">--</div>
+          </div>
+          <div class="tile-unit">Tage</div>
+        </div>
+
+        <div class="tile tile-purple">
+          <div>
+            <div class="tile-label">Geplant</div>
+            <div class="tile-value" id="tilePlanned">--</div>
+          </div>
+          <div class="tile-unit">Tage</div>
+        </div>
+
+        <div class="tile tile-green" id="tileRemaining">
+          <div>
+            <div class="tile-label">Noch zu verplanen</div>
+            <div class="tile-value" id="tileRemainingVal">--</div>
+          </div>
+          <div class="tile-unit">Tage</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 3: PLANNED + HOLIDAYS -->
+  <div class="panel">
+    <div class="panel-header">
+      <span class="section-dot dot-purple"></span>
+      <h2>Geplante Urlaube</h2>
+    </div>
+    <div class="panel-body">
+      <div class="view-toggle">
+        <button class="btn active" id="btnListView">Liste</button>
+        <button class="btn" id="btnCalView">Kalender</button>
+      </div>
+      <div id="listView">
+        <div class="vacation-list" id="vacationList"></div>
+        <div class="holiday-section">
+          <div class="holiday-section-header">Hamburger Feiertage — nächste 12 Monate</div>
+          <div id="holidayList"></div>
+        </div>
+      </div>
+      <div id="calView" style="display:none">
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 4: ADD VACATION -->
+  <div class="panel">
+    <div class="panel-header">
+      <span class="section-dot dot-orange"></span>
+      <h2>Urlaub hinzufügen</h2>
+    </div>
+    <div class="panel-body">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="inputFrom">Von</label>
+          <input type="date" id="inputFrom">
+        </div>
+        <div class="form-group">
+          <label for="inputTo">Bis (einschließlich)</label>
+          <input type="date" id="inputTo">
+        </div>
+        <div class="form-group">
+          <label for="inputDays">Urlaubstage</label>
+          <input type="number" id="inputDays" min="0.5" step="0.5" placeholder="0">
+          <span class="hint" id="daysHint"></span>
+        </div>
+        <div class="form-group">
+          <label for="inputDesc">Beschreibung (optional)</label>
+          <input type="text" id="inputDesc" placeholder="z.B. Sommerurlaub">
+        </div>
+        <div class="form-group full-width" style="flex-direction:row; align-items:flex-start; gap:var(--sp-2); flex-wrap:wrap;">
+          <button class="btn btn-primary" id="btnAdd">Hinzufügen</button>
+          <div class="form-error" id="formError"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script>
+// ===========================
+// CONFIGURATION
+// ===========================
+const CONFIG = {
+  annualEntitlement: 30,
+  region: 'HH',
+};
+
+// ===========================
+// INITIAL DATA FROM XLSX
+// ===========================
+const INITIAL_VACATIONS = [
+  { "id": "xlsx_1", "from": "2026-05-12", "to": "2026-05-17", "days": 3,  "description": "Wien" },
+  { "id": "xlsx_2", "from": "2026-07-03", "to": "2026-07-10", "days": 6,  "description": "Barcelona" },
+  { "id": "xlsx_3", "from": "2026-08-03", "to": "2026-08-03", "days": 1,  "description": "Zusatztag" },
+  { "id": "xlsx_4", "from": "2026-09-01", "to": "2026-09-05", "days": 5,  "description": "Belgien" },
+  { "id": "xlsx_5", "from": "2026-10-05", "to": "2026-10-05", "days": 1,  "description": "Bilbao" },
+  { "id": "xlsx_6", "from": "2026-11-02", "to": "2026-11-13", "days": 10, "description": "Gran Canaria" },
+  { "id": "xlsx_7", "from": "2026-12-28", "to": "2026-12-30", "days": 3,  "description": "Weihnachten" }
+];
+
+// ===========================
+// PERSISTENCE
+// ===========================
+const STORAGE_KEY = 'vacation_planner_v2';
+
+function loadState() {
+  try { const r = localStorage.getItem(STORAGE_KEY); return r ? JSON.parse(r) : null; }
+  catch { return null; }
+}
+function saveState(s) { localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); }
+function defaultState() {
+  return { balanceLastYear: null, takenCYTD: null, importDate: null, plannedVacations: INITIAL_VACATIONS, extraDays: 0 };
+}
+
+// ===========================
+// HOLIDAY CALCULATION (Hamburg)
+// ===========================
+function easterSunday(year) {
+  const a = year % 19, b = Math.floor(year / 100), c = year % 100;
+  const d = Math.floor(b / 4), e = b % 4;
+  const f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4), k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day   = ((h + l - 7 * m + 114) % 31) + 1;
+  return new Date(year, month - 1, day);
+}
+
+function dateStr(d) {
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+
+function shiftDays(date, n) {
+  const d = new Date(date); d.setDate(d.getDate() + n); return d;
+}
+
+const holidayCache = {};
+function hamburgHolidays(year) {
+  if (holidayCache[year]) return holidayCache[year];
+  const easter = easterSunday(year);
+  const set = new Set([
+    `${year}-01-01`, `${year}-05-01`, `${year}-10-03`,
+    `${year}-10-31`, `${year}-12-25`, `${year}-12-26`,
+    dateStr(shiftDays(easter, -2)), dateStr(shiftDays(easter,  1)),
+    dateStr(shiftDays(easter, 39)), dateStr(shiftDays(easter, 50)),
+  ]);
+  holidayCache[year] = set;
+  return set;
+}
+
+function hamburgHolidayNames(year) {
+  const easter = easterSunday(year);
+  return {
+    [`${year}-01-01`]: 'Neujahr',
+    [`${year}-05-01`]: 'Tag der Arbeit',
+    [`${year}-10-03`]: 'Tag der Deutschen Einheit',
+    [`${year}-10-31`]: 'Reformationstag',
+    [`${year}-12-25`]: '1. Weihnachtstag',
+    [`${year}-12-26`]: '2. Weihnachtstag',
+    [dateStr(shiftDays(easter, -2))]: 'Karfreitag',
+    [dateStr(shiftDays(easter,  1))]: 'Ostermontag',
+    [dateStr(shiftDays(easter, 39))]: 'Christi Himmelfahrt',
+    [dateStr(shiftDays(easter, 50))]: 'Pfingstmontag',
+  };
+}
+
+// 24.12. und 31.12. — vom Arbeitgeber als arbeitsfrei "geschenkt"
+const employerFreeCache = {};
+function employerFreeDays(year) {
+  if (employerFreeCache[year]) return employerFreeCache[year];
+  const set = new Set([`${year}-12-24`, `${year}-12-31`]);
+  employerFreeCache[year] = set;
+  return set;
+}
+function employerFreeDayNames(year) {
+  return {
+    [`${year}-12-24`]: 'Heiligabend',
+    [`${year}-12-31`]: 'Silvester',
+  };
+}
+
+function isWorkday(date) {
+  const dow = date.getDay();
+  if (dow === 0 || dow === 6) return false;
+  const ds = dateStr(date);
+  const y  = date.getFullYear();
+  return !hamburgHolidays(y).has(ds) && !employerFreeDays(y).has(ds);
+}
+
+function countWorkdays(fromStr, toStr) {
+  const cur = new Date(fromStr + 'T00:00:00');
+  const end = new Date(toStr   + 'T00:00:00');
+  let n = 0;
+  while (cur <= end) { if (isWorkday(cur)) n++; cur.setDate(cur.getDate() + 1); }
+  return n;
+}
+
+function getUpcomingHolidays() {
+  const today = new Date(); today.setHours(0,0,0,0);
+  const cutoff = new Date(today.getFullYear(), today.getMonth() + 13, 1);
+  const seen = new Set();
+  const result = [];
+  for (let y = today.getFullYear(); y <= cutoff.getFullYear(); y++) {
+    const names = hamburgHolidayNames(y);
+    for (const [ds, name] of Object.entries(names)) {
+      if (seen.has(ds)) continue;
+      seen.add(ds);
+      const d = new Date(ds + 'T00:00:00');
+      if (d >= today && d < cutoff) result.push({ ds, name, d, employer: false });
+    }
+    const efNames = employerFreeDayNames(y);
+    for (const [ds, name] of Object.entries(efNames)) {
+      if (seen.has(ds)) continue;
+      seen.add(ds);
+      const d = new Date(ds + 'T00:00:00');
+      if (d >= today && d < cutoff) result.push({ ds, name, d, employer: true });
+    }
+  }
+  return result.sort((a, b) => a.ds.localeCompare(b.ds));
+}
+
+// ===========================
+// HTML PARSER
+// ===========================
+function getEffectiveColor(el) {
+  const c = el.getAttribute('color');
+  if (c) return c.toLowerCase();
+  const style = el.getAttribute('style') || '';
+  const sm = style.match(/color\s*:\s*(#[0-9a-fA-F]{3,6})/i);
+  if (sm) return sm[1].toLowerCase();
+  let p = el.parentElement, depth = 0;
+  while (p && depth < 6) {
+    const pc = p.getAttribute('color');
+    if (pc) return pc.toLowerCase();
+    const ps = p.getAttribute('style') || '';
+    const pm = ps.match(/color\s*:\s*(#[0-9a-fA-F]{3,6})/i);
+    if (pm) return pm[1].toLowerCase();
+    p = p.parentElement; depth++;
+  }
+  const cf = el.querySelector('[color]');
+  if (cf) return cf.getAttribute('color').toLowerCase();
+  return '';
+}
+
+function isBlue(color) { return color.replace('#', '') === '0273bc'; }
+
+function parseNumber(raw) {
+  const s = raw.replace(/[^\d.,-]/g, '');
+  const normalized = (s.includes('.') && s.includes(','))
+    ? s.replace(/\./g, '').replace(',', '.')
+    : s.replace(',', '.');
+  const val = parseFloat(normalized);
+  return isNaN(val) ? null : val;
+}
+
+function elText(el) {
+  return el.textContent.replace(/ /g, ' ').replace(/ /g, ' ').trim();
+}
+
+function isPlausible(n) { return n >= 0.5 && n <= 2000; }
+
+function collectBlue(els, startIdx) {
+  const pos = [], neg = [];
+  for (let j = startIdx; j < Math.min(startIdx + 60, els.length); j++) {
+    const val = elText(els[j]);
+    if (!isBlue(getEffectiveColor(els[j])) || !/\d/.test(val)) continue;
+    const n = parseNumber(val);
+    if (n === null) continue;
+    if (n >= 0) pos.push(n); else neg.push(n);
+  }
+  return { pos, neg };
+}
+
+function firstPlausible(arr) { return arr.find(isPlausible) ?? null; }
+
+function searchInElements(els, curBalance, curTaken, diagMap) {
+  let balanceSrc = null, takenSrc = null;
+  for (let i = 0; i < els.length; i++) {
+    const t = elText(els[i]);
+    if (t.includes('Balance From End Of Last Year') && !balanceSrc)
+      balanceSrc = { idx: i, ...collectBlue(els, i + 1) };
+    if ((t.includes('Vacation Hours Taken CYTD') || t.includes('Vacation Taken CYTD')) && !takenSrc)
+      takenSrc = { idx: i, ...collectBlue(els, i + 1) };
+  }
+  if (balanceSrc && curBalance === null) {
+    const picked = firstPlausible(balanceSrc.pos);
+    curBalance = picked;
+    if (diagMap) diagMap.balance = { pos: balanceSrc.pos, neg: balanceSrc.neg, picked, fallback: false };
+  }
+  if (curTaken === null) {
+    let picked = null, fallback = false;
+    if (balanceSrc && balanceSrc.neg.length) {
+      picked = firstPlausible(balanceSrc.neg.map(n => Math.abs(n)));
+      fallback = picked !== null;
+    }
+    if (picked === null && takenSrc) picked = firstPlausible(takenSrc.pos);
+    if (picked !== null) curTaken = picked;
+    if (diagMap) diagMap.taken = {
+      pos: takenSrc?.pos ?? [], neg: takenSrc?.neg ?? [],
+      negFromBalance: balanceSrc?.neg ?? [], picked, fallback,
+    };
+  }
+  return [curBalance, curTaken];
+}
+
+function regexFallback(rawHtml, curBalance, curTaken) {
+  const labels = [
+    { re: /Balance From End Of Last Year/i,        key: 'balance' },
+    { re: /Vacation(?:\s+Hours)?\s+Taken\s+CYTD/i, key: 'taken'   },
+  ];
+  for (const { re, key } of labels) {
+    if (key === 'balance' && curBalance !== null) continue;
+    if (key === 'taken'   && curTaken   !== null) continue;
+    const idx = rawHtml.search(re);
+    if (idx === -1) continue;
+    const snippet = rawHtml.slice(idx, idx + 4000);
+    const numRe = /(?:color\s*[=:]\s*["']?\s*#?0273bc[^>]*>|#0273bc[^>]*>)\s*([0-9][0-9.,]*)/gi;
+    let m, candidates = [];
+    while ((m = numRe.exec(snippet)) !== null) {
+      const n = parseNumber(m[1]);
+      if (n !== null) candidates.push(n);
+    }
+    const picked = firstPlausible(candidates) ?? candidates.find(n => n > 0) ?? null;
+    if (picked !== null) {
+      if (key === 'balance') curBalance = picked;
+      else                   curTaken   = picked;
+    }
+  }
+  return [curBalance, curTaken];
+}
+
+function detectEncoding(arrayBuffer) {
+  const bytes = new Uint8Array(arrayBuffer, 0, Math.min(4096, arrayBuffer.byteLength));
+  if (bytes[0] === 0xFF && bytes[1] === 0xFE) return 'utf-16le';
+  if (bytes[0] === 0xFE && bytes[1] === 0xFF) return 'utf-16be';
+  if (bytes[0] === 0xEF && bytes[1] === 0xBB && bytes[2] === 0xBF) return 'utf-8';
+  let hits = 0;
+  const len = Math.min(80, bytes.length - 1);
+  for (let i = 0; i < len; i += 2)
+    if (bytes[i] >= 0x20 && bytes[i] < 0x80 && bytes[i+1] === 0x00) hits++;
+  if (hits >= 28) return 'utf-16le';
+  const head = new TextDecoder('latin1').decode(bytes);
+  const m = head.match(/charset\s*=\s*["']?\s*([\w-]+)/i);
+  if (m) {
+    const raw = m[1].toLowerCase().trim();
+    if (/^utf.?8$/i.test(raw))                               return 'utf-8';
+    if (/^utf.?16(le)?$/i.test(raw))                         return 'utf-16le';
+    if (/^utf.?16be$/i.test(raw))                            return 'utf-16be';
+    if (/^(windows.?1252|cp.?1252|win.?1252)$/i.test(raw))   return 'windows-1252';
+    if (/^(iso.?8859.?1|latin.?1)$/i.test(raw))              return 'iso-8859-1';
+    return raw;
+  }
+  return 'utf-8';
+}
+
+function parseReportHTML(htmlText) {
+  const doc    = new DOMParser().parseFromString(htmlText, 'text/html');
+  const nobrs  = Array.from(doc.querySelectorAll('nobr'));
+  const allEls = Array.from(doc.querySelectorAll('*'));
+
+  const tagCounts = {};
+  allEls.forEach(el => { const t = el.tagName; tagCounts[t] = (tagCounts[t]||0)+1; });
+  const tagSummary = Object.entries(tagCounts).sort((a,b)=>b[1]-a[1]).slice(0,15)
+    .map(([t,n])=>`${t}:${n}`).join('  ');
+
+  const nobrLines = nobrs
+    .map(el => { const t = elText(el); return t ? `[${getEffectiveColor(el)||'?'}] ${t}` : null; })
+    .filter(Boolean);
+
+  const diagMap = {};
+  let [balanceHours, takenHours] = searchInElements(nobrs, null, null, diagMap);
+  if (balanceHours === null || takenHours === null)
+    [balanceHours, takenHours] = searchInElements(allEls, balanceHours, takenHours, diagMap);
+  if (balanceHours === null || takenHours === null)
+    [balanceHours, takenHours] = regexFallback(htmlText, balanceHours, takenHours);
+
+  const seen = new Set();
+  const textSample = allEls
+    .map(el => { const t = elText(el); return (t.length > 3 && t.length < 200) ? t : null; })
+    .filter(Boolean).filter(t => { if (seen.has(t)) return false; seen.add(t); return true; })
+    .slice(0, 50);
+
+  const debugLines = [
+    `Elemente: ${allEls.length}  |  <nobr>: ${nobrs.length}`,
+    `Encoding (Meta): ${doc.querySelector('meta[charset]')?.getAttribute('charset') || '(nicht angegeben)'}`,
+    `Tags: ${tagSummary}`, '',
+    `=== nobr (${nobrLines.length}) ===`, ...nobrLines.slice(0, 30), '',
+    `=== Text-Stichprobe ===`, ...textSample,
+  ];
+  return { balanceHours, takenHours, debugLines, diagMap };
+}
+
+// ===========================
+// CALCULATIONS
+// ===========================
+function calcStats(s) {
+  const gesamtVerfuegbar = (s.balanceLastYear || 0) + CONFIG.annualEntitlement + (s.extraDays || 0);
+  const bereitsGenommen  = s.takenCYTD || 0;
+  const geplant          = (s.plannedVacations || []).reduce((sum, v) => sum + (v.days || 0), 0);
+  const zuVerplanen      = gesamtVerfuegbar - bereitsGenommen - geplant;
+  return { gesamtVerfuegbar, bereitsGenommen, geplant, zuVerplanen };
+}
+
+// ===========================
+// HELPERS
+// ===========================
+function fmt(n) {
+  if (n === null || n === undefined) return '--';
+  return Math.round(n * 100) / 100 === Math.round(n)
+    ? String(Math.round(n))
+    : (Math.round(n * 100) / 100).toLocaleString('de-DE', { maximumFractionDigits: 2 });
+}
+
+function fmtDateDE(str) {
+  if (!str) return '';
+  const [y, m, d] = str.split('-');
+  return `${d}.${m}.${y}`;
+}
+
+function escHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function genId() {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2);
+}
+
+const DOW_SHORT = ['So','Mo','Di','Mi','Do','Fr','Sa'];
+
+// ===========================
+// ALERTS
+// ===========================
+function clearAlerts() {
+  ['alertSuccess','alertWarning','alertError'].forEach(id => {
+    const el = document.getElementById(id);
+    el.classList.remove('visible');
+    el.innerHTML = '';
+  });
+}
+function showAlert(type, html) {
+  clearAlerts();
+  const map = { success:'alertSuccess', warning:'alertWarning', error:'alertError' };
+  const el = document.getElementById(map[type]);
+  el.innerHTML = html;
+  el.classList.add('visible');
+}
+
+// ===========================
+// STATE
+// ===========================
+let appState   = loadState() || defaultState();
+let activeView = 'list';
+
+// ===========================
+// RENDER
+// ===========================
+function updateImportAccordion() {
+  const body = document.getElementById('importBody');
+  const btn  = document.getElementById('importToggle');
+  const tag  = document.getElementById('importTag');
+  if (appState.importDate) {
+    btn.setAttribute('aria-expanded', 'false');
+    body.classList.add('collapsed');
+    tag.style.display = '';
+    tag.textContent   = `Stand: ${fmtDateDE(appState.importDate)}`;
+  }
+}
+
+function renderAll() {
+  renderHeader();
+  renderDashboard();
+  renderVacationList();
+  renderHolidayList();
+  if (activeView === 'calendar') renderCalendar();
+}
+
+function renderHeader() {
+  const el = document.getElementById('importDateDisplay');
+  if (appState.importDate) {
+    const d = new Date(appState.importDate + 'T00:00:00');
+    el.textContent = `Stand: ${d.toLocaleDateString('de-DE',{day:'2-digit',month:'long',year:'numeric'})}`;
+  } else {
+    el.textContent = 'Noch kein Report importiert.';
+  }
+  document.getElementById('headerDate').textContent =
+    new Date().toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'short',year:'numeric'});
+}
+
+function renderDashboard() {
+  const hasData = appState.balanceLastYear !== null;
+  document.getElementById('dashboardHint').style.display = hasData ? 'none' : 'block';
+
+  // Always sync the extra days input
+  const extraInput = document.getElementById('inputExtraDays');
+  if (extraInput) extraInput.value = appState.extraDays || 0;
+
+  const extraDays = appState.extraDays || 0;
+  document.getElementById('tileExtraDaysVal').textContent = fmt(extraDays);
+
+  if (!hasData) {
+    ['tileBalance','tileEntitlement','tileTotal','tileTaken','tilePlanned','tileRemainingVal']
+      .forEach(id => { document.getElementById(id).textContent = '--'; });
+    document.getElementById('tileTotalFormula').textContent = '';
+    document.getElementById('tileRemaining').className = 'tile tile-green';
+    return;
+  }
+  const st = calcStats(appState);
+  document.getElementById('tileBalance').textContent      = fmt(appState.balanceLastYear);
+  document.getElementById('tileEntitlement').textContent  = fmt(CONFIG.annualEntitlement);
+  document.getElementById('tileTotal').textContent        = fmt(st.gesamtVerfuegbar);
+  document.getElementById('tileTaken').textContent        = fmt(st.bereitsGenommen);
+  document.getElementById('tilePlanned').textContent      = fmt(st.geplant);
+  document.getElementById('tileRemainingVal').textContent = fmt(st.zuVerplanen);
+
+  // Formula annotation inside the Gesamt-tile
+  document.getElementById('tileTotalFormula').innerHTML =
+    `${fmt(appState.balanceLastYear)} Resturlaub<br>` +
+    `+ ${fmt(CONFIG.annualEntitlement)} Jahresanspruch<br>` +
+    `+ ${fmt(extraDays)} Zusatztage<br>` +
+    `<strong>= ${fmt(st.gesamtVerfuegbar)} Tage</strong>`;
+
+  const tileEl = document.getElementById('tileRemaining');
+  tileEl.className = 'tile ' + (st.zuVerplanen < 0 ? 'tile-red' : 'tile-green');
+  const bar = tileEl.querySelector('.tile-accent-bar');
+  if (bar) bar.style.background = '';
+}
+
+function renderVacationList() {
+  const list = document.getElementById('vacationList');
+  const vacations = [...(appState.plannedVacations || [])].sort((a,b) => a.from.localeCompare(b.from));
+  if (!vacations.length) {
+    list.innerHTML = `<div class="empty-state"><span class="empty-state-icon">🌴</span>Noch keine Urlaube geplant.</div>`;
+    return;
+  }
+  list.innerHTML = vacations.map(v => `
+    <div class="vacation-card">
+      <div>
+        <div class="vacation-card-period">
+          <span>${fmtDateDE(v.from)} – ${fmtDateDE(v.to)}</span>
+          <span class="tag tag-teal">${fmt(v.days)} Tage</span>
+        </div>
+        ${v.description ? `<div class="vacation-card-desc">${escHtml(v.description)}</div>` : ''}
+      </div>
+      <button class="btn btn-danger" onclick="deleteVacation('${escHtml(v.id)}')">Entfernen</button>
+    </div>
+  `).join('');
+}
+
+function deleteVacation(id) {
+  if (!confirm('Diesen Urlaub wirklich löschen?')) return;
+  appState.plannedVacations = (appState.plannedVacations || []).filter(v => v.id !== id);
+  saveState(appState);
+  renderAll();
+}
+
+function renderHolidayList() {
+  const container = document.getElementById('holidayList');
+  const holidays  = getUpcomingHolidays();
+  const today     = new Date(); today.setHours(0,0,0,0);
+  const todayStr  = dateStr(today);
+
+  if (!holidays.length) {
+    container.innerHTML = '<div class="empty-state" style="padding:var(--sp-3) 0">Keine Feiertage gefunden.</div>';
+    return;
+  }
+
+  const byYear = {};
+  holidays.forEach(h => {
+    const y = h.d.getFullYear();
+    if (!byYear[y]) byYear[y] = [];
+    byYear[y].push(h);
+  });
+
+  let html = '';
+  for (const [year, list] of Object.entries(byYear)) {
+    html += `<div class="holiday-year">${year}</div><div class="holiday-list">`;
+    for (const h of list) {
+      const isPast  = h.ds < todayStr;
+      const isToday = h.ds === todayStr;
+      const dow     = DOW_SHORT[h.d.getDay()];
+      const cls     = ['holiday-row', isPast ? 'is-past' : '', isToday ? 'is-today' : ''].join(' ').trim();
+      const tag     = h.employer
+        ? `<span class="tag tag-green" style="margin-left:6px">🎁 Arbeitgeberfrei</span>`
+        : '';
+      html += `<div class="${cls}">
+        <span class="holiday-date">${fmtDateDE(h.ds)}</span>
+        <span class="holiday-dow">${dow}</span>
+        <span class="holiday-name">${escHtml(h.name)}${tag}</span>
+      </div>`;
+    }
+    html += `</div>`;
+  }
+  container.innerHTML = html;
+}
+
+// ===========================
+// CALENDAR
+// ===========================
+const MONTH_NAMES = ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+const DAY_HDR     = ['Mo','Di','Mi','Do','Fr','Sa','So'];
+
+function renderCalendar() {
+  const grid    = document.getElementById('calendarGrid');
+  const today   = new Date(); today.setHours(0,0,0,0);
+  const todayStr = dateStr(today);
+
+  const vacDates = new Set();
+  for (const v of (appState.plannedVacations || [])) {
+    const cur = new Date(v.from + 'T00:00:00');
+    const end = new Date(v.to   + 'T00:00:00');
+    while (cur <= end) { vacDates.add(dateStr(cur)); cur.setDate(cur.getDate()+1); }
+  }
+
+  let html = '';
+  for (let mi = 0; mi < 12; mi++) {
+    const ref      = new Date(today.getFullYear(), today.getMonth() + mi, 1);
+    const year     = ref.getFullYear();
+    const month    = ref.getMonth();
+    const hols     = hamburgHolidays(year);
+    const efDays   = employerFreeDays(year);
+    const dim      = new Date(year, month+1, 0).getDate();
+    const firstDow = (ref.getDay() + 6) % 7;
+
+    html += `<div class="month-cal">
+      <div class="month-cal-header">${MONTH_NAMES[month]} ${year}</div>
+      <div class="month-cal-grid">`;
+    DAY_HDR.forEach(h => { html += `<div class="dcell-hdr">${h}</div>`; });
+    for (let k = 0; k < firstDow; k++) html += `<div class="dcell empty"></div>`;
+
+    for (let d = 1; d <= dim; d++) {
+      const cur        = new Date(year, month, d);
+      const ds         = dateStr(cur);
+      const dow        = cur.getDay();
+      const weekend    = dow === 0 || dow === 6;
+      const holiday    = hols.has(ds);
+      const empFree    = efDays.has(ds);
+      const vac        = vacDates.has(ds);
+      const isToday    = ds === todayStr;
+      let cls = 'dcell';
+      if (weekend)  cls += ' weekend';
+      if (holiday)  cls += ' holiday';
+      if (empFree)  cls += ' employer-free';
+      if (vac)      cls += ' vacation';
+      if (isToday)  cls += ' today';
+      const title = holiday ? 'Feiertag (Hamburg)' : empFree ? 'Arbeitgeberfrei (kein Urlaubstag)' : '';
+      html += `<div class="${cls}"${title ? ` title="${title}"` : ''}>`
+            + (isToday ? `<span class="today-num">${d}</span>` : d)
+            + `</div>`;
+    }
+    html += `</div></div>`;
+  }
+  grid.innerHTML = html;
+}
+
+// ===========================
+// FORM
+// ===========================
+function recalcWorkdays() {
+  const from = document.getElementById('inputFrom').value;
+  const to   = document.getElementById('inputTo').value;
+  if (from && to && to >= from) {
+    const wd = countWorkdays(from, to);
+    document.getElementById('inputDays').value = wd;
+    document.getElementById('daysHint').textContent = `${wd} Arbeitstage (Mo–Fr, ohne Hamburger Feiertage)`;
+  } else {
+    document.getElementById('daysHint').textContent = '';
+  }
+}
+
+function addVacation() {
+  const from    = document.getElementById('inputFrom').value;
+  const to      = document.getElementById('inputTo').value;
+  const daysRaw = document.getElementById('inputDays').value;
+  const desc    = document.getElementById('inputDesc').value.trim();
+  const errEl   = document.getElementById('formError');
+  errEl.classList.remove('visible');
+
+  if (!from)                                { showFormError('Bitte ein Startdatum angeben.'); return; }
+  if (!to)                                  { showFormError('Bitte ein Enddatum angeben.'); return; }
+  if (to < from)                            { showFormError('Das Enddatum muss nach dem Startdatum liegen.'); return; }
+  const days = parseFloat(daysRaw);
+  if (!daysRaw || isNaN(days) || days <= 0) { showFormError('Bitte eine gültige Anzahl Urlaubstage angeben (> 0).'); return; }
+
+  appState.plannedVacations = [
+    ...(appState.plannedVacations || []),
+    { id: genId(), from, to, days, description: desc },
+  ];
+  saveState(appState);
+  document.getElementById('inputFrom').value = '';
+  document.getElementById('inputTo').value   = '';
+  document.getElementById('inputDays').value = '';
+  document.getElementById('inputDesc').value = '';
+  document.getElementById('daysHint').textContent = '';
+  renderAll();
+}
+
+function showFormError(msg) {
+  const el = document.getElementById('formError');
+  el.textContent = msg;
+  el.classList.add('visible');
+}
+
+// ===========================
+// FILE IMPORT
+// ===========================
+function processFile(file) {
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    const buffer = e.target.result;
+    const encoding = detectEncoding(buffer);
+    let htmlText;
+    try   { htmlText = new TextDecoder(encoding).decode(buffer); }
+    catch { htmlText = new TextDecoder('utf-8').decode(buffer); }
+
+    const { balanceHours, takenHours, debugLines, diagMap } = parseReportHTML(htmlText);
+
+    const missing = [];
+    if (balanceHours === null) missing.push('"Balance From End Of Last Year"');
+    if (takenHours   === null) missing.push('"Vacation Hours Taken CYTD"');
+
+    if (missing.length) {
+      showAlert('error', `
+        <div class="notification-title">Fehler beim Parsen</div>
+        Folgende Felder wurden nicht gefunden: ${missing.join(', ')}<br>
+        Erkannte Kodierung: <code>${escHtml(encoding)}</code>
+        <details>
+          <summary>Debug-Ausgabe</summary>
+          <pre>${escHtml(debugLines.join('\n'))}</pre>
+        </details>`);
+      return;
+    }
+
+    const balanceDays = Math.round((balanceHours / 8) * 100) / 100;
+    const takenDays   = Math.round((takenHours   / 8) * 100) / 100;
+    const isUpdate    = appState.balanceLastYear !== null;
+
+    appState.balanceLastYear = balanceDays;
+    appState.takenCYTD       = takenDays;
+    appState.importDate      = new Date().toISOString().slice(0, 10);
+    saveState(appState);
+
+    const b = diagMap.balance;
+    const t = diagMap.taken;
+    const diagText = [
+      `Balance From End Of Last Year`,
+      b ? `  Blau+: [${b.pos.join(', ')}]  Blau-: [${b.neg.join(', ')}]  → ${b.picked}` : '  (kein Treffer)',
+      ``,
+      `Vacation Hours Taken CYTD`,
+      t ? `  Blau+: [${t.pos.join(', ')}]  Neg.aus Balance: [${t.negFromBalance.join(', ')}]  → ${t.picked}${t.fallback ? ' (aus Abzugswert)' : ''}` : '  (kein Treffer)',
+    ].join('\n');
+
+    const details = `Resturlaub Vorjahr: ${balanceHours} h = <strong>${balanceDays} Tage</strong> &ensp;|&ensp; Bereits genommen: ${takenHours} h = <strong>${takenDays} Tage</strong>
+      <details style="margin-top:6px"><summary>Diagnose</summary><pre>${escHtml(diagText)}</pre></details>`;
+
+    if (isUpdate) {
+      showAlert('warning', `<div class="notification-title">Importdaten aktualisiert — geplante Urlaube bleiben erhalten</div>${details}`);
+    } else {
+      showAlert('success', `<div class="notification-title">Import erfolgreich</div>${details}`);
+    }
+    renderAll();
+  };
+  reader.onerror = () => showAlert('error', '<div class="notification-title">Lesefehler</div>Die Datei konnte nicht gelesen werden.');
+  reader.readAsArrayBuffer(file);
+}
+
+// ===========================
+// BOOTSTRAP
+// ===========================
+document.addEventListener('DOMContentLoaded', () => {
+  const fileInput = document.getElementById('fileInput');
+  const dropZone  = document.getElementById('dropZone');
+
+  dropZone.addEventListener('click', () => fileInput.click());
+  dropZone.addEventListener('keydown', e => { if (e.key==='Enter'||e.key===' ') fileInput.click(); });
+  fileInput.addEventListener('change', e => {
+    if (e.target.files[0]) processFile(e.target.files[0]);
+    fileInput.value = '';
+  });
+
+  dropZone.addEventListener('dragenter', e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+  dropZone.addEventListener('dragover',  e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+  dropZone.addEventListener('dragleave', e => { if (!dropZone.contains(e.relatedTarget)) dropZone.classList.remove('dragover'); });
+  dropZone.addEventListener('drop', e => {
+    e.preventDefault(); dropZone.classList.remove('dragover');
+    if (e.dataTransfer.files[0]) processFile(e.dataTransfer.files[0]);
+  });
+
+  document.getElementById('inputFrom').addEventListener('change', recalcWorkdays);
+  document.getElementById('inputTo').addEventListener('change',   recalcWorkdays);
+  document.getElementById('btnAdd').addEventListener('click', addVacation);
+
+  // Extra days handler
+  document.getElementById('inputExtraDays').addEventListener('input', e => {
+    const val = parseFloat(e.target.value);
+    appState.extraDays = (isNaN(val) || val < 0) ? 0 : val;
+    saveState(appState);
+    renderDashboard();
+  });
+
+  document.getElementById('btnListView').addEventListener('click', () => {
+    activeView = 'list';
+    document.getElementById('listView').style.display = '';
+    document.getElementById('calView').style.display  = 'none';
+    document.getElementById('btnListView').classList.add('active');
+    document.getElementById('btnCalView').classList.remove('active');
+  });
+  document.getElementById('btnCalView').addEventListener('click', () => {
+    activeView = 'calendar';
+    document.getElementById('listView').style.display = 'none';
+    document.getElementById('calView').style.display  = '';
+    document.getElementById('btnListView').classList.remove('active');
+    document.getElementById('btnCalView').classList.add('active');
+    renderCalendar();
+  });
+
+  // Accordion
+  const importToggle = document.getElementById('importToggle');
+  const importBody   = document.getElementById('importBody');
+  importToggle.addEventListener('click', () => {
+    const isOpen = importToggle.getAttribute('aria-expanded') === 'true';
+    importToggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    importBody.classList.toggle('collapsed', isOpen);
+  });
+
+  renderAll();
+  updateImportAccordion();
+});
+</script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  const swCode = `
+self.addEventListener('install', e => {
+  e.waitUntil(
+    caches.open('urlaubsplaner-v1').then(c => c.addAll([location.pathname]))
+  );
+  self.skipWaiting();
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(clients.claim());
+});
+self.addEventListener('fetch', e => {
+  e.respondWith(
+    caches.match(e.request).then(r => r || fetch(e.request).catch(() => caches.match(e.request)))
+  );
+});
+`;
+  const blob = new Blob([swCode], { type: 'application/javascript' });
+  const swUrl = URL.createObjectURL(blob);
+  navigator.serviceWorker.register(swUrl).catch(() => {});
+}
+</script>
+</body></html>
